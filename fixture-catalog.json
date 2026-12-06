@@ -1,0 +1,35 @@
+{
+  "currency": "USD",
+  "models": [
+    {
+      "slug": "fixture-still",
+      "generationAvailable": false,
+      "other": "synthetic-other-field",
+      "parameters": {
+        "image-to-image": {
+          "type": "object",
+          "properties": {
+            "size": {
+              "type": "string",
+              "enum": [
+                "1K",
+                "2K"
+              ]
+            },
+            "quality": {
+              "type": "string",
+              "enum": [
+                "draft",
+                "standard"
+              ]
+            }
+          },
+          "required": [
+            "size"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}
